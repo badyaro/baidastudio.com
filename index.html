@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baida Studio</title>
+  <meta name="description" content="Baida Studio is a small independent game studio. Now making Varangians: Come and Rule, a settlement sim at the dawn of Rus'.">
+  <link rel="canonical" href="https://baidastudio.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Baida Studio">
+  <meta property="og:description" content="A small independent game studio. Now making Varangians: Come and Rule.">
+  <meta property="og:url" content="https://baidastudio.com/">
+  <meta property="og:image" content="https://baidastudio.com/game.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    /* The studio's page: the bark and oak of the game's kit, one column, no script, no counter, no cookie. */
+    @font-face { font-family: "Fira Sans"; src: url("fonts/FiraSans-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+    @font-face { font-family: "Kurale"; src: url("fonts/Kurale-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+    :root { --bark: #e6dcc6; --oak: #3a2a20; --oak-light: #5a4230; --text: #3b2a1e; --text-on-oak: #eadfc8; --amber: #c8781e; --muted: #6e5a48; }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body { display: flex; flex-direction: column; min-height: 100vh; margin: 0; background: var(--bark); color: var(--text); font: 400 18px/1.55 "Fira Sans", system-ui, sans-serif; }
+    a { color: inherit; }
+    .wrap { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 16px; }
+    header { background: var(--oak); color: var(--text-on-oak); border-bottom: 3px solid var(--oak-light); padding: 40px 0 34px; }
+    h1, h2 { font-family: "Kurale", Georgia, serif; font-weight: 400; line-height: 1.15; }
+    h1 { margin: 0; font-size: clamp(36px, 7vw, 56px); }
+    .lead { margin: 8px 0 0; font-size: clamp(18px, 2.4vw, 21px); opacity: 0.92; }
+    main { flex: 1 0 auto; padding: 36px 0 12px; }
+    h2 { margin: 0 0 14px; font-size: clamp(24px, 3.6vw, 30px); }
+    .game { display: block; text-decoration: none; background: var(--oak); color: var(--text-on-oak); border: 3px solid var(--oak); border-radius: 4px; overflow: hidden; }
+    .game:hover, .game:focus-visible { border-color: var(--amber); }
+    .game img { display: block; width: 100%; height: auto; aspect-ratio: 1920 / 1072; object-fit: cover; }
+    .game .text { padding: 14px 18px 18px; }
+    .game strong { display: block; font-family: "Kurale", Georgia, serif; font-weight: 400; font-size: 24px; }
+    .game span { display: block; margin-top: 4px; }
+    .game .go { margin-top: 10px; color: #e6b86a; }
+    .contact { margin: 30px 0 0; }
+    footer { margin-top: 40px; padding: 20px 0 28px; background: var(--oak); color: var(--text-on-oak); font-size: 15px; }
+    footer p { margin: 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Baida Studio</h1>
+      <p class="lead">A small independent game studio.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h2>Our game</h2>
+      <a class="game" href="https://varangiansgame.com/">
+        <img src="game.jpg" width="1200" height="670" alt="The prince, a warrior and a smith on a high bank of the Dnipro, the town and longships behind them.">
+        <div class="text">
+          <strong>Varangians: Come and Rule</strong>
+          <span>A settlement sim at the dawn of Rus', where nothing gets built until someone agrees to build it. Coming to Steam in 2027.</span>
+          <span class="go">varangiansgame.com →</span>
+        </div>
+      </a>
+      <p class="contact">Write to us: <a href="mailto:info@baidastudio.com">info@baidastudio.com</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>© 2026 Baida Studio LLC</p>
+    </div>
+  </footer>
+</body>
+</html>
